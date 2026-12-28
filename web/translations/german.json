@@ -1,0 +1,423 @@
+{
+  "locale": "de-DE",
+  "common": {
+    "save": "Speichern",
+    "cancel": "Abbrechen",
+    "delete": "Löschen",
+    "edit": "Ändern",
+    "close": "Schließen",
+    "yes": "Ja",
+    "today": "Heute",
+    "add": "Hinzufügen",
+    "search": "Suchen",
+    "searching": "Suche ...",
+    "nothingFound": "Nichts gefunden.",
+    "color": "Farbe",
+    "unchanged": "unverändert"
+  },
+  "dates": {
+    "today": "heute",
+    "tomorrow": "morgen",
+    "yesterday": "seit gestern",
+    "daysAgo": "seit {days} Tagen"
+  },
+  "colors": ["Blau", "Orange", "Türkis", "Gelb", "Pink", "Grün", "Violett", "Rot"],
+  "pin": {
+    "label": "PIN (4 Ziffern)",
+    "format": "Genau 4 Ziffern",
+    "of": "PIN von {name}",
+    "entered": "{digits} von 4 Ziffern eingegeben"
+  },
+  "keyboard": {
+    "space": "Leertaste",
+    "done": "Fertig"
+  },
+  "status": {
+    "stale": "alter Stand",
+    "offline": "Keine Verbindung zum Dashboard-Server"
+  },
+  "start": {
+    "welcome": "Willkommen!",
+    "welcomeText": "Lege zuerst dein Admin-Konto an. Damit richtest du später Widgets, Personen und Kalender ein.",
+    "yourName": "Dein Name",
+    "repeatPin": "PIN wiederholen",
+    "phoneHint": "Keine Tastatur zur Hand? Öffne {value} auf einem Handy oder Computer im selben WLAN.",
+    "go": "Los geht's",
+    "pinMismatch": "Die beiden PINs sind verschieden.",
+    "login": "Anmelden",
+    "loginText": "Mit deinem Namen und deiner PIN."
+  },
+  "menu": {
+    "title": "Menü",
+    "hello": "Hallo {name}",
+    "customize": "Anpassen",
+    "settings": "Einstellungen",
+    "logout": "Abmelden",
+    "whoAreYou": "Wer bist du?",
+    "unlock": "Entsperren"
+  },
+  "layout": {
+    "hint": "Ziehen zum Verschieben, Ecke unten rechts für die Größe",
+    "addWidget": "Widget hinzufügen",
+    "noSpace": "Kein Platz mehr. Verkleinere oder entferne zuerst ein Widget.",
+    "configure": "Einstellen",
+    "nothingToConfigure": "Hier gibt es nichts einzustellen.",
+    "remove": "Entfernen",
+    "view": "Ansicht"
+  },
+  "widgets": {
+    "clock": "Uhr & Datum",
+    "weather": "Wetter",
+    "departures": "Abfahrten",
+    "calendar": "Kalender",
+    "todos": "To-dos",
+    "meals": "Speiseplan",
+    "shopping": "Einkaufsliste",
+    "chores": "Haushaltsaufgaben",
+    "users": "Benutzer wechseln",
+    "points": "Punkte (Monat)"
+  },
+  "clock": {
+    "seconds": "Sekunden anzeigen"
+  },
+  "weather": {
+    "views": { "day": "Heute", "hourly": "Stündlich", "week": "7 Tage" },
+    "conditions": {
+      "clear": "Klar",
+      "mostlyClear": "Meist klar",
+      "partlyCloudy": "Teils bewölkt",
+      "overcast": "Bedeckt",
+      "fog": "Nebel",
+      "drizzle": "Nieselregen",
+      "rain": "Regen",
+      "snow": "Schnee",
+      "rainShowers": "Regenschauer",
+      "snowShowers": "Schneeschauer",
+      "thunderstorm": "Gewitter"
+    },
+    "plants": {
+      "alder_pollen": "Erle",
+      "birch_pollen": "Birke",
+      "grass_pollen": "Gräser",
+      "mugwort_pollen": "Beifuß",
+      "olive_pollen": "Olive",
+      "ragweed_pollen": "Ambrosia"
+    },
+    "uv": "UV max. {value}",
+    "exposure": "{uv} · Pollen {pollen} ›",
+    "peaks": "Tageshöchstwerte",
+    "pollenUnit": "Pollenflug in Körnern pro m³",
+    "pollenNote": "– Keine Daten. Pollenprognosen nur für Europa. Quelle: CAMS ENSEMBLE / Open-Meteo.",
+    "feelsLike": "gefühlt {temperature}",
+    "asOf": "Stand {time}",
+    "noPlace": "Unter „Anpassen“ am Zahnrad einen Ort wählen.",
+    "place": "Ort: {value}",
+    "notChosen": "Noch nicht gewählt",
+    "placeSearch": "Ort oder Postleitzahl"
+  },
+  "departures": {
+    "providers": {
+      "vbn": "VBN – Bremen und Niedersachsen",
+      "vvo": "VVO – Dresden, Sachsen",
+      "vrn": "VRN – Rhein-Neckar, Karlsruhe",
+      "vrr": "VRR – Rhein-Ruhr (Testsystem)",
+      "trias": "Eigener TRIAS-Zugang"
+    },
+    "noStop": "Haltestelle fehlt noch. Unter 'Anpassen' auf ⚙ in diesem Widget tippen.",
+    "track": "Gleis {platform}",
+    "bay": "Steig {platform}",
+    "cancelled": "fällt aus",
+    "now": "jetzt",
+    "scheduled": "(Plan)",
+    "none": "Keine Abfahrten in nächster Zeit.",
+    "stopSearch": "Ort oder Haltestelle",
+    "all": "Alle",
+    "current": "Aktuell: {value}",
+    "default": "Standard",
+    "line": "Linie (genaue Bezeichnung)",
+    "direction": "Richtung (Teil des Zielnamens)",
+    "changeStop": "Haltestelle wechseln",
+    "changeStopHint": "Eine neue Auswahl setzt beide Filter zurück.",
+    "network": "Verkehrsverbund",
+    "trias": {
+      "change": "TRIAS-Zugang ändern",
+      "setup": "TRIAS-Zugang einrichten",
+      "saved": "TRIAS-Zugang gespeichert.",
+      "shared": "Änderungen gelten sofort für alle Kacheln mit eigenem TRIAS-Zugang.",
+      "url": "Server-Adresse",
+      "key": "Zugangsschlüssel (RequestorRef)",
+      "save": "Zugang speichern"
+    }
+  },
+  "calendar": {
+    "views": { "week": "Woche", "twoweeks": "2 Wochen", "month": "Monat" },
+    "allDay": "ganztägig",
+    "noEvents": "Keine Termine.",
+    "untitled": "(ohne Titel)",
+    "previous": "Zurück",
+    "next": "Weiter",
+    "unreachable": "Nicht erreichbar: {names}",
+    "none": "Noch kein Kalender hinterlegt."
+  },
+  "todos": {
+    "new": "Neues To-do",
+    "clear": "Erledigte löschen",
+    "empty": "Alles erledigt 🎉"
+  },
+  "shopping": {
+    "new": "Neuer Artikel",
+    "clear": "Gekaufte löschen",
+    "empty": "Noch nichts auf der Liste.",
+    "duplicate": "Steht schon auf der Einkaufsliste."
+  },
+  "meals": {
+    "previousWeek": "Vorige Woche",
+    "nextWeek": "Nächste Woche",
+    "plan": "Planen",
+    "planFor": "Planen für {day}",
+    "addMeal": "Gericht hinzufügen · {day}",
+    "showIngredients": "Zutaten & Einkaufsliste",
+    "new": "Neues Gericht",
+    "newFor": "Neu für {day}",
+    "addNew": "+ Neues Gericht",
+    "editTitle": "Gericht bearbeiten",
+    "meal": "Gericht",
+    "mealExample": "z. B. Pfannkuchen",
+    "ingredients": "Zutaten mit Mengen",
+    "ingredient": "Zutat mit Menge",
+    "ingredientExample": "z. B. 250 g Mehl",
+    "addIngredient": "+ Zutat",
+    "removeIngredient": "Zutat entfernen",
+    "saveAndPlan": "Speichern & einplanen",
+    "editHint": "Änderungen gelten für alle Tage. Die Einkaufsliste bleibt unverändert.",
+    "confirmDelete": "„{title}“ endgültig aus der Sammlung und allen Tagen löschen?",
+    "deleteEverywhere": "{title} überall löschen",
+    "added": {
+      "one": "{count} Artikel zur Einkaufsliste hinzugefügt.",
+      "other": "{count} Artikel zur Einkaufsliste hinzugefügt."
+    },
+    "allListed": "Alles steht schon auf der Einkaufsliste.",
+    "toShopping": "Auf die Einkaufsliste ({selected})",
+    "missing": "Was fehlt noch? Entferne den Haken bei Zutaten, die schon zu Hause sind.",
+    "listed": "Schon auf der Liste",
+    "noIngredients": "Noch keine Zutaten hinterlegt.",
+    "edit": "Bearbeiten",
+    "addIngredients": "Zutaten hinzufügen",
+    "unplan": "Vom Plan nehmen"
+  },
+  "chores": {
+    "title": "Haushalt",
+    "whoDidIt": "\"{title}\" - wer war's?",
+    "confirmUndo": "\"{title}\" doch nicht erledigt?",
+    "undo": "Zurücknehmen",
+    "empty": "Noch keine Aufgaben. Anlegen unter Einstellungen > Aufgaben.",
+    "nothingToday": "Heute ist nichts fällig.",
+    "todayOnly": "Nur heute fällige und überfällige Aufgaben anzeigen"
+  },
+  "points": {
+    "title": "Punkte",
+    "badge": { "one": "{count} P", "other": "{count} P" },
+    "points": { "one": "{count} Punkt", "other": "{count} Punkte" },
+    "chores": { "one": "{count} Aufgabe", "other": "{count} Aufgaben" },
+    "disabled": "Das Punktesystem ist ausgeschaltet.",
+    "inMonth": "Punkte im {month}",
+    "columns": ["Datum", "Wer", "Aufgabe", "Punkte"],
+    "empty": "In diesem Monat wurde noch nichts erledigt.",
+    "previousMonth": "Voriger Monat",
+    "nextMonth": "Nächster Monat",
+    "showLog": "Einzelne Aufgaben anzeigen"
+  },
+  "settings": {
+    "sections": {
+      "general": "Allgemein",
+      "display": "Anzeige",
+      "people": "Personen",
+      "calendars": "Kalender",
+      "chores": "Aufgaben",
+      "meals": "Gerichte",
+      "shopping": "Einkaufsliste",
+      "remote": "Fernzugriff",
+      "system": "System"
+    },
+    "general": {
+      "language": "Sprache",
+      "languageHint": "Gilt für alle Geräte.",
+      "appearance": "Aussehen",
+      "theme": "Farbschema",
+      "themes": {
+        "dark": "Dunkel (Standard)",
+        "light": "Hell",
+        "christmas": "Weihnachten",
+        "newyear": "Neujahr",
+        "autumn": "Herbst",
+        "summer": "Sommer",
+        "easter": "Ostern",
+        "neon": "Neon",
+        "modern": "Modern"
+      },
+      "autoLogout": "Automatische Abmeldung",
+      "logoutMinutes": "Logout nach Inaktivität (Minuten)",
+      "logoutHint": "0 = aus. Gilt für alle Geräte. Am Kiosk bleibt das Dashboard sichtbar und wird gesperrt.",
+      "unlockPin": "PIN zum Entsperren am Kiosk verlangen",
+      "unlockHint": "Aus: Ein Tipp auf den Namen genügt. Einstellungen und Anpassen brauchen weiterhin die Admin-PIN."
+    },
+    "display": {
+      "brightness": "Helligkeit am Kiosk",
+      "scheduled": "Täglich nach Zeitplan dimmen",
+      "from": "Von",
+      "to": "Bis",
+      "scheduledBrightness": "Helligkeit im Zeitraum (%)",
+      "scheduledHint": "Gleiche Zeiten gelten ganztägig. Bei Eingabe wird der Zeitplan für eine Minute pausiert.",
+      "idle": "Bei Inaktivität dimmen",
+      "idleMinutes": "Wartezeit (Minuten)",
+      "idleBrightness": "Helligkeit bei Inaktivität (%)",
+      "idleHint": "Sind beide Regeln aktiv, gilt der niedrigere Wert. Die Anzeige wird im Browser abgedunkelt."
+    },
+    "people": {
+      "new": "Neue Person",
+      "add": "+ Person",
+      "admin": "Admin (darf alles einstellen)",
+      "confirmDelete": "{name} mit allen gesammelten Punkten löschen?",
+      "intro": "Jede Person kann Aufgaben abhaken, Punkte sammeln und sich mit Name und PIN am Handy anmelden."
+    },
+    "calendars": {
+      "new": "Neuer Kalender",
+      "add": "+ Kalender",
+      "nameExample": "z. B. Familie oder Abfall",
+      "url": "iCal-Adresse",
+      "urlExample": "https://... oder webcal://...",
+      "urlHint": "Google: Kalendereinstellungen > 'Privatadresse im iCal-Format'. Apple: Kalender freigeben > 'Öffentlicher Kalender'. Abfall: beim Entsorger nach 'iCal' oder 'Kalender abonnieren' suchen.",
+      "confirmDelete": "Kalender \"{name}\" entfernen?",
+      "intro": "Alle Kalender erscheinen gemeinsam im Kalender-Widget, jeder in seiner Farbe."
+    },
+    "chores": {
+      "rhythms": {
+        "1 days": "täglich",
+        "1 weeks": "wöchentlich",
+        "2 weeks": "alle 2 Wochen",
+        "1 months": "monatlich",
+        "3 months": "alle 3 Monate",
+        "custom": "eigener Rhythmus ..."
+      },
+      "units": { "days": "Tage", "weeks": "Wochen", "months": "Monate" },
+      "every": "alle",
+      "everyUnit": "alle {every} {unit}",
+      "number": "Anzahl",
+      "unit": "Einheit",
+      "new": "Neue Aufgabe",
+      "add": "+ Aufgabe",
+      "chore": "Aufgabe",
+      "example": "z. B. Müll rausbringen",
+      "howOften": "Wie oft?",
+      "nextDue": "Nächstes Mal fällig",
+      "firstDue": "Zum ersten Mal fällig",
+      "dueHint": "Der Wochentag bzw. Tag im Monat gilt auch für alle weiteren Termine.",
+      "pointsHint": "0 = keine Punkte",
+      "confirmDelete": "\"{title}\" löschen? Gesammelte Punkte bleiben erhalten.",
+      "enablePoints": "Punkte für erledigte Aufgaben vergeben",
+      "due": "fällig {day}",
+      "empty": "Noch keine Aufgaben."
+    },
+    "meals": {
+      "intro": "Diese Gerichte stehen im Speiseplan zur Auswahl.",
+      "noIngredients": "Keine Zutaten",
+      "empty": "Noch keine Gerichte.",
+      "add": "+ Gericht"
+    },
+    "shopping": {
+      "item": "Artikel",
+      "alreadyBought": "Schon gekauft",
+      "bought": "gekauft",
+      "confirmDelete": "\"{title}\" löschen?",
+      "add": "+ Artikel"
+    },
+    "remote": {
+      "confirmNewKey": "Neuen Schlüssel erzeugen? Der bisherige funktioniert dann nicht mehr.",
+      "create": "Erzeugen",
+      "yourKey": "Dein API-Key",
+      "keyHint": "Wird nur jetzt angezeigt. Gib ihn in der Companion-App ein und teile ihn mit niemandem.",
+      "intro": "Für die spätere Companion-App. Von außen braucht jede Anfrage den API-Key und zusätzlich Name + PIN. Ohne API-Key ist der Zugriff aus dem Internet gesperrt.",
+      "status": "Status: {value}",
+      "active": "API-Key ist aktiv",
+      "locked": "gesperrt (kein API-Key)",
+      "newKey": "Neuen API-Key erzeugen",
+      "createKey": "API-Key erzeugen",
+      "lock": "Fernzugriff sperren",
+      "confirmLock": "API-Key löschen und Fernzugriff sperren?",
+      "lockShort": "Sperren",
+      "router": "Portfreigabe im Router",
+      "routerHint": "Nur diesen Port auf den Raspberry Pi weiterleiten: {value}. Den Port 8080 niemals freigeben.",
+      "fingerprint": "Zertifikat-Fingerabdruck (SHA-256)",
+      "noCertificate": "Es fehlt ein Zertifikat, daher ist der Internet-Port aus. Ist openssl installiert?"
+    },
+    "system": {
+      "updating": "Update läuft. Das Dashboard startet danach von selbst neu ...",
+      "updateFailed": "Das Update hat nicht geklappt. Die bisherige Version läuft weiter.",
+      "checking": "Suche nach Updates ...",
+      "changes": "Neu:",
+      "updateNow": "Jetzt aktualisieren",
+      "upToDate": "Alles aktuell 👍",
+      "version": "Version: {value}",
+      "unknownVersion": "unbekannt",
+      "check": "Nach Updates suchen",
+      "remoteSetup": "Bequem vom Handy oder Computer einrichten",
+      "openInWifi": "Im selben WLAN öffnen: {value}",
+      "exitKiosk": "Kiosk beenden und Desktop zeigen"
+    }
+  },
+  "errors": {
+    "invalidInput": "Bitte die Eingaben prüfen.",
+    "internal": "Im Dashboard ist ein Fehler aufgetreten.",
+    "access": {
+      "apiKey": "API-Key fehlt oder ist ungültig.",
+      "homeNetworkOnly": "Nur im Heimnetz erreichbar.",
+      "tooManyTries": "Zu viele Fehlversuche. Bitte {minutes} Min. warten.",
+      "wrongLogin": "Name oder PIN ist falsch.",
+      "loginRequired": "Bitte anmelden.",
+      "adminRequired": "Dafür sind Admin-Rechte nötig."
+    },
+    "people": {
+      "setupDone": "Die Einrichtung ist schon abgeschlossen.",
+      "nameTaken": "Diesen Namen gibt es schon.",
+      "lastAdmin": "Mindestens ein Admin muss übrig bleiben.",
+      "pinRequired": "Bitte eine 4-stellige PIN vergeben."
+    },
+    "sources": {
+      "placeIncomplete": "Ort und Koordinaten fehlen.",
+      "noPlace": "Noch kein Ort eingestellt.",
+      "noPollen": "Keine Pollendaten.",
+      "httpOnly": "Nur http(s)-Adressen sind erlaubt.",
+      "unreachable": "Die Adresse ist nicht erreichbar.",
+      "tooLarge": "Die Antwort ist zu groß.",
+      "icalRequired": "Bitte die iCal-Adresse angeben.",
+      "notIcal": "Unter dieser Adresse liegt kein iCal-Kalender.",
+      "badEvents": "Der Kalender enthält ungültige Termine."
+    },
+    "departures": {
+      "noTrias": "Noch kein TRIAS-Zugang eingestellt.",
+      "reselectVbn": "Bitte die Haltestelle für VBN neu auswählen.",
+      "reselectStop": "Bitte die Haltestelle für den aktuellen Anbieter neu auswählen.",
+      "notTrias": "Unter dieser Adresse antwortet kein TRIAS-Server.",
+      "reported": "Die Fahrplanauskunft meldet: {reason}",
+      "refused": "Die Fahrplanauskunft lehnt die Anfrage ab. Stimmt der Zugangsschlüssel?",
+      "vbnStops": "Ungültige Antwort der VBN-Haltestellensuche.",
+      "vbnNoData": "Keine Fahrplandaten für diese VBN-Haltestelle verfügbar.",
+      "vbnInvalid": "Ungültige Fahrplandaten von VBN."
+    },
+    "household": {
+      "mealNotFound": "Gericht nicht gefunden.",
+      "choreNotFound": "Aufgabe nicht gefunden.",
+      "entryNotFound": "Eintrag nicht gefunden.",
+      "onlySelf": "Du kannst nur für dich selbst abhaken.",
+      "whoDidIt": "Bitte auswählen, wer die Aufgabe erledigt hat.",
+      "alreadyDone": "Die Aufgabe ist schon erledigt.",
+      "notYours": "Das hat jemand anderes erledigt.",
+      "adminUndo": "Ältere Einträge kann nur ein Admin zurücknehmen."
+    },
+    "system": {
+      "github": "GitHub ist gerade nicht erreichbar.",
+      "updateRunning": "Ein Update läuft schon.",
+      "piOnly": "Geht nur auf dem Raspberry Pi."
+    }
+  }
+}

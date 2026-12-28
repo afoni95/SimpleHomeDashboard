@@ -1,0 +1,423 @@
+{
+  "locale": "en-GB",
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "close": "Close",
+    "yes": "Yes",
+    "today": "Today",
+    "add": "Add",
+    "search": "Search",
+    "searching": "Searching ...",
+    "nothingFound": "Nothing found.",
+    "color": "Colour",
+    "unchanged": "unchanged"
+  },
+  "dates": {
+    "today": "today",
+    "tomorrow": "tomorrow",
+    "yesterday": "yesterday",
+    "daysAgo": "{days} days ago"
+  },
+  "colors": ["Blue", "Orange", "Turquoise", "Yellow", "Pink", "Green", "Purple", "Red"],
+  "pin": {
+    "label": "PIN (4 digits)",
+    "format": "Exactly 4 digits",
+    "of": "PIN for {name}",
+    "entered": "{digits} of 4 digits entered"
+  },
+  "keyboard": {
+    "space": "Space",
+    "done": "Done"
+  },
+  "status": {
+    "stale": "outdated",
+    "offline": "No connection to the dashboard server"
+  },
+  "start": {
+    "welcome": "Welcome!",
+    "welcomeText": "First, create your admin account. You will use it to set up widgets, people and calendars.",
+    "yourName": "Your name",
+    "repeatPin": "Repeat PIN",
+    "phoneHint": "No keyboard at hand? Open {value} on a phone or computer in the same Wi-Fi.",
+    "go": "Let's go",
+    "pinMismatch": "The two PINs do not match.",
+    "login": "Log in",
+    "loginText": "With your name and PIN."
+  },
+  "menu": {
+    "title": "Menu",
+    "hello": "Hello {name}",
+    "customize": "Customise",
+    "settings": "Settings",
+    "logout": "Log out",
+    "whoAreYou": "Who are you?",
+    "unlock": "Unlock"
+  },
+  "layout": {
+    "hint": "Drag to move, use the bottom right corner to resize",
+    "addWidget": "Add widget",
+    "noSpace": "No space left. Shrink or remove a widget first.",
+    "configure": "Configure",
+    "nothingToConfigure": "There is nothing to configure here.",
+    "remove": "Remove",
+    "view": "View"
+  },
+  "widgets": {
+    "clock": "Clock & date",
+    "weather": "Weather",
+    "departures": "Departures",
+    "calendar": "Calendar",
+    "todos": "To-dos",
+    "meals": "Meal plan",
+    "shopping": "Shopping list",
+    "chores": "Household chores",
+    "users": "Switch user",
+    "points": "Points (month)"
+  },
+  "clock": {
+    "seconds": "Show seconds"
+  },
+  "weather": {
+    "views": { "day": "Today", "hourly": "Hourly", "week": "7 days" },
+    "conditions": {
+      "clear": "Clear",
+      "mostlyClear": "Mostly clear",
+      "partlyCloudy": "Partly cloudy",
+      "overcast": "Overcast",
+      "fog": "Fog",
+      "drizzle": "Drizzle",
+      "rain": "Rain",
+      "snow": "Snow",
+      "rainShowers": "Rain showers",
+      "snowShowers": "Snow showers",
+      "thunderstorm": "Thunderstorm"
+    },
+    "plants": {
+      "alder_pollen": "Alder",
+      "birch_pollen": "Birch",
+      "grass_pollen": "Grass",
+      "mugwort_pollen": "Mugwort",
+      "olive_pollen": "Olive",
+      "ragweed_pollen": "Ragweed"
+    },
+    "uv": "UV max. {value}",
+    "exposure": "{uv} · Pollen {pollen} ›",
+    "peaks": "Today's peak values",
+    "pollenUnit": "Pollen count in grains per m³",
+    "pollenNote": "– No data. Pollen forecasts cover Europe only. Source: CAMS ENSEMBLE / Open-Meteo.",
+    "feelsLike": "feels like {temperature}",
+    "asOf": "As of {time}",
+    "noPlace": "Choose a location under “Customise” using the gear icon.",
+    "place": "Location: {value}",
+    "notChosen": "Not chosen yet",
+    "placeSearch": "Town or postcode"
+  },
+  "departures": {
+    "providers": {
+      "vbn": "VBN – Bremen and Lower Saxony",
+      "vvo": "VVO – Dresden, Saxony",
+      "vrn": "VRN – Rhine-Neckar, Karlsruhe",
+      "vrr": "VRR – Rhine-Ruhr (test system)",
+      "trias": "Own TRIAS access"
+    },
+    "noStop": "No stop chosen yet. Under 'Customise', tap ⚙ on this widget.",
+    "track": "Platform {platform}",
+    "bay": "Stop {platform}",
+    "cancelled": "cancelled",
+    "now": "now",
+    "scheduled": "(scheduled)",
+    "none": "No departures any time soon.",
+    "stopSearch": "Town or stop",
+    "all": "All",
+    "current": "Current: {value}",
+    "default": "Default",
+    "line": "Line (exact name)",
+    "direction": "Direction (part of the destination name)",
+    "changeStop": "Change stop",
+    "changeStopHint": "Choosing a new stop resets both filters.",
+    "network": "Transit network",
+    "trias": {
+      "change": "Change TRIAS access",
+      "setup": "Set up TRIAS access",
+      "saved": "TRIAS access saved.",
+      "shared": "Changes apply immediately to all widgets using your own TRIAS access.",
+      "url": "Server address",
+      "key": "Access key (RequestorRef)",
+      "save": "Save access"
+    }
+  },
+  "calendar": {
+    "views": { "week": "Week", "twoweeks": "2 weeks", "month": "Month" },
+    "allDay": "all day",
+    "noEvents": "No events.",
+    "untitled": "(untitled)",
+    "previous": "Back",
+    "next": "Next",
+    "unreachable": "Unreachable: {names}",
+    "none": "No calendar added yet."
+  },
+  "todos": {
+    "new": "New to-do",
+    "clear": "Delete completed",
+    "empty": "All done 🎉"
+  },
+  "shopping": {
+    "new": "New item",
+    "clear": "Delete purchased",
+    "empty": "Nothing on the list yet.",
+    "duplicate": "Already on the shopping list."
+  },
+  "meals": {
+    "previousWeek": "Previous week",
+    "nextWeek": "Next week",
+    "plan": "Plan",
+    "planFor": "Plan for {day}",
+    "addMeal": "Add meal · {day}",
+    "showIngredients": "Ingredients & shopping list",
+    "new": "New meal",
+    "newFor": "New for {day}",
+    "addNew": "+ New meal",
+    "editTitle": "Edit meal",
+    "meal": "Meal",
+    "mealExample": "e.g. pancakes",
+    "ingredients": "Ingredients with quantities",
+    "ingredient": "Ingredient with quantity",
+    "ingredientExample": "e.g. 250 g flour",
+    "addIngredient": "+ Ingredient",
+    "removeIngredient": "Remove ingredient",
+    "saveAndPlan": "Save & plan",
+    "editHint": "Changes apply to every day. The shopping list stays as it is.",
+    "confirmDelete": "Permanently delete “{title}” from the collection and all days?",
+    "deleteEverywhere": "Delete {title} everywhere",
+    "added": {
+      "one": "{count} item added to the shopping list.",
+      "other": "{count} items added to the shopping list."
+    },
+    "allListed": "Everything is already on the shopping list.",
+    "toShopping": "Add to shopping list ({selected})",
+    "missing": "What do you still need? Untick the ingredients you already have at home.",
+    "listed": "Already on the list",
+    "noIngredients": "No ingredients added yet.",
+    "edit": "Edit",
+    "addIngredients": "Add ingredients",
+    "unplan": "Remove from plan"
+  },
+  "chores": {
+    "title": "Chores",
+    "whoDidIt": "\"{title}\" - who did it?",
+    "confirmUndo": "\"{title}\" not done after all?",
+    "undo": "Undo",
+    "empty": "No chores yet. Add them under Settings > Chores.",
+    "nothingToday": "Nothing is due today.",
+    "todayOnly": "Only show chores that are due today or overdue"
+  },
+  "points": {
+    "title": "Points",
+    "badge": { "one": "{count} pt", "other": "{count} pts" },
+    "points": { "one": "{count} point", "other": "{count} points" },
+    "chores": { "one": "{count} chore", "other": "{count} chores" },
+    "disabled": "The points system is turned off.",
+    "inMonth": "Points in {month}",
+    "columns": ["Date", "Who", "Chore", "Points"],
+    "empty": "Nothing has been completed this month.",
+    "previousMonth": "Previous month",
+    "nextMonth": "Next month",
+    "showLog": "Show individual chores"
+  },
+  "settings": {
+    "sections": {
+      "general": "General",
+      "display": "Display",
+      "people": "People",
+      "calendars": "Calendars",
+      "chores": "Chores",
+      "meals": "Meals",
+      "shopping": "Shopping list",
+      "remote": "Remote access",
+      "system": "System"
+    },
+    "general": {
+      "language": "Language",
+      "languageHint": "Applies to all devices.",
+      "appearance": "Appearance",
+      "theme": "Colour scheme",
+      "themes": {
+        "dark": "Dark (default)",
+        "light": "Light",
+        "christmas": "Christmas",
+        "newyear": "New Year",
+        "autumn": "Autumn",
+        "summer": "Summer",
+        "easter": "Easter",
+        "neon": "Neon",
+        "modern": "Modern"
+      },
+      "autoLogout": "Automatic logout",
+      "logoutMinutes": "Log out after inactivity (minutes)",
+      "logoutHint": "0 = off. Applies to all devices. On the kiosk, the dashboard stays visible but is locked.",
+      "unlockPin": "Require PIN to unlock the kiosk",
+      "unlockHint": "Off: tapping a name is enough. Settings and Customise still require the admin PIN."
+    },
+    "display": {
+      "brightness": "Kiosk brightness",
+      "scheduled": "Dim daily on a schedule",
+      "from": "From",
+      "to": "To",
+      "scheduledBrightness": "Brightness during schedule (%)",
+      "scheduledHint": "Identical times apply all day. Any input pauses the schedule for one minute.",
+      "idle": "Dim when inactive",
+      "idleMinutes": "Delay (minutes)",
+      "idleBrightness": "Brightness when inactive (%)",
+      "idleHint": "If both rules are active, the lower value applies. The picture is darkened in the browser."
+    },
+    "people": {
+      "new": "New person",
+      "add": "+ Person",
+      "admin": "Admin (can change all settings)",
+      "confirmDelete": "Delete {name} and all collected points?",
+      "intro": "Everyone can complete chores, collect points and log in on their phone with name and PIN."
+    },
+    "calendars": {
+      "new": "New calendar",
+      "add": "+ Calendar",
+      "nameExample": "e.g. family or waste collection",
+      "url": "iCal address",
+      "urlExample": "https://... or webcal://...",
+      "urlHint": "Google: Calendar settings > 'Secret address in iCal format'. Apple: Share calendar > 'Public Calendar'. Waste collection: look for 'iCal' or 'subscribe to calendar' on your provider's website.",
+      "confirmDelete": "Remove calendar \"{name}\"?",
+      "intro": "All calendars appear together in the calendar widget, each in its own colour."
+    },
+    "chores": {
+      "rhythms": {
+        "1 days": "daily",
+        "1 weeks": "weekly",
+        "2 weeks": "every 2 weeks",
+        "1 months": "monthly",
+        "3 months": "every 3 months",
+        "custom": "custom interval ..."
+      },
+      "units": { "days": "days", "weeks": "weeks", "months": "months" },
+      "every": "every",
+      "everyUnit": "every {every} {unit}",
+      "number": "Number",
+      "unit": "Unit",
+      "new": "New chore",
+      "add": "+ Chore",
+      "chore": "Chore",
+      "example": "e.g. take out the bins",
+      "howOften": "How often?",
+      "nextDue": "Next due",
+      "firstDue": "First due",
+      "dueHint": "The weekday or day of the month also applies to all following dates.",
+      "pointsHint": "0 = no points",
+      "confirmDelete": "Delete \"{title}\"? Collected points are kept.",
+      "enablePoints": "Award points for completed chores",
+      "due": "due {day}",
+      "empty": "No chores yet."
+    },
+    "meals": {
+      "intro": "These meals can be chosen in the meal plan.",
+      "noIngredients": "No ingredients",
+      "empty": "No meals yet.",
+      "add": "+ Meal"
+    },
+    "shopping": {
+      "item": "Item",
+      "alreadyBought": "Already purchased",
+      "bought": "purchased",
+      "confirmDelete": "Delete \"{title}\"?",
+      "add": "+ Item"
+    },
+    "remote": {
+      "confirmNewKey": "Generate a new key? The current one will stop working.",
+      "create": "Generate",
+      "yourKey": "Your API key",
+      "keyHint": "Shown only once. Enter it in the companion app and do not share it with anyone.",
+      "intro": "For the future companion app. From outside, every request needs the API key plus name + PIN. Without an API key, access from the internet is blocked.",
+      "status": "Status: {value}",
+      "active": "API key is active",
+      "locked": "blocked (no API key)",
+      "newKey": "Generate new API key",
+      "createKey": "Generate API key",
+      "lock": "Block remote access",
+      "confirmLock": "Delete the API key and block remote access?",
+      "lockShort": "Block",
+      "router": "Port forwarding in the router",
+      "routerHint": "Forward only this port to the Raspberry Pi: {value}. Never expose port 8080.",
+      "fingerprint": "Certificate fingerprint (SHA-256)",
+      "noCertificate": "There is no certificate, so the internet port is off. Is openssl installed?"
+    },
+    "system": {
+      "updating": "Updating. The dashboard will restart by itself afterwards ...",
+      "updateFailed": "The update failed. The previous version is still running.",
+      "checking": "Checking for updates ...",
+      "changes": "New:",
+      "updateNow": "Update now",
+      "upToDate": "Everything is up to date 👍",
+      "version": "Version: {value}",
+      "unknownVersion": "unknown",
+      "check": "Check for updates",
+      "remoteSetup": "Set up from your phone or computer",
+      "openInWifi": "Open in the same Wi-Fi: {value}",
+      "exitKiosk": "Exit kiosk and show desktop"
+    }
+  },
+  "errors": {
+    "invalidInput": "Please check your input.",
+    "internal": "An error occurred in the dashboard.",
+    "access": {
+      "apiKey": "API key is missing or invalid.",
+      "homeNetworkOnly": "Only available in the home network.",
+      "tooManyTries": "Too many failed attempts. Please wait {minutes} min.",
+      "wrongLogin": "Name or PIN is wrong.",
+      "loginRequired": "Please log in.",
+      "adminRequired": "This requires admin rights."
+    },
+    "people": {
+      "setupDone": "Setup is already complete.",
+      "nameTaken": "This name is already taken.",
+      "lastAdmin": "At least one admin must remain.",
+      "pinRequired": "Please set a 4-digit PIN."
+    },
+    "sources": {
+      "placeIncomplete": "Location and coordinates are missing.",
+      "noPlace": "No location set yet.",
+      "noPollen": "No pollen data.",
+      "httpOnly": "Only http(s) addresses are allowed.",
+      "unreachable": "The address cannot be reached.",
+      "tooLarge": "The response is too large.",
+      "icalRequired": "Please enter the iCal address.",
+      "notIcal": "There is no iCal calendar at this address.",
+      "badEvents": "The calendar contains invalid events."
+    },
+    "departures": {
+      "noTrias": "No TRIAS access set up yet.",
+      "reselectVbn": "Please choose the stop for VBN again.",
+      "reselectStop": "Please choose the stop for the current provider again.",
+      "notTrias": "No TRIAS server responds at this address.",
+      "reported": "The timetable service reports: {reason}",
+      "refused": "The timetable service rejects the request. Is the access key correct?",
+      "vbnStops": "Invalid response from the VBN stop search.",
+      "vbnNoData": "No timetable data available for this VBN stop.",
+      "vbnInvalid": "Invalid timetable data from VBN."
+    },
+    "household": {
+      "mealNotFound": "Meal not found.",
+      "choreNotFound": "Chore not found.",
+      "entryNotFound": "Entry not found.",
+      "onlySelf": "You can only complete chores for yourself.",
+      "whoDidIt": "Please choose who completed the chore.",
+      "alreadyDone": "This chore is already done.",
+      "notYours": "Someone else completed this.",
+      "adminUndo": "Only an admin can undo older entries."
+    },
+    "system": {
+      "github": "GitHub cannot be reached right now.",
+      "updateRunning": "An update is already running.",
+      "piOnly": "Only works on the Raspberry Pi."
+    }
+  }
+}

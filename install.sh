@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
 # Richtet das HomeDashboard auf einem Raspberry Pi (Raspberry Pi OS 64 Bit, Desktop) ein:
-#   curl -fsSL https://raw.githubusercontent.com/afoni95/HomeDashboard/main/install.sh | bash
+#   curl -fsSL https://raw.githubusercontent.com/afoni95/SimpleHomeDashboard/main/install.sh | bash
 # Kann gefahrlos noch einmal ausgefuehrt werden, Daten bleiben erhalten.
 set -euo pipefail
 
-REPO="${HOMEDASHBOARD_REPO:-https://github.com/afoni95/HomeDashboard.git}"
+REPO="${HOMEDASHBOARD_REPO:-https://github.com/afoni95/SimpleHomeDashboard.git}"
 DIR="$HOME/HomeDashboard"
 
 step() { printf '\n\033[1;34m==> %s\033[0m\n' "$*"; }

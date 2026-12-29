@@ -12,7 +12,7 @@ Du brauchst einen Raspberry Pi mit **Raspberry Pi OS (64 Bit) Desktop** und Inte
 2. Kopiere diese Zeile hinein und drücke Enter. Falls ein Passwort verlangt wird, ist das deines Pi-Benutzers gemeint.
 
    ```bash
-   curl -fsSL https://raw.githubusercontent.com/afoni95/HomeDashboard/main/install.sh | bash
+   curl -fsSL https://raw.githubusercontent.com/afoni95/SimpleHomeDashboard/main/install.sh | bash
    ```
 3. Neu starten: `sudo reboot`
 

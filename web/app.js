@@ -326,7 +326,8 @@ function asAdmin(action) {
     })), "narrow");
     el.querySelector(".pinpad").focus();
   };
-  if (admins.length === 1) return enter(admins[0]);
+  const chosen = admins.length === 1 ? admins[0] : admins.find((a) => a.id === state.kioskUserId);
+  if (chosen) return enter(chosen);
   const el = dialog(t("menu.whoAreYou"), h("div", { className: "people" }, admins.map((a) =>
     button(a.name, () => { el.close(); enter(a); }, { style: { "--c": a.color } }))));
 }
